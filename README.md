@@ -33,7 +33,10 @@ frontend/e-commerce/     # Angular 18 con SSR (@angular/ssr)
 ## Cómo ejecutarlo
 
 ```bash
-# Backend (configura la conexión a PostgreSQL en application.properties)
+# Backend: la conexión a PostgreSQL se lee de variables de entorno
+export DB_PASSWORD=tu_contraseña            # obligatoria
+export DB_USERNAME=postgres                 # opcional (por defecto: postgres)
+export DB_URL=jdbc:postgresql://localhost:5432/tienda  # opcional
 cd backend && ./mvnw spring-boot:run
 
 # Frontend
